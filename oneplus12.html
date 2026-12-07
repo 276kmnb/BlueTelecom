@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnePlus 12 — Blue Telecom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="winter-promo-bar">
+    <span class="winter-badge">❄️ Oferte de Iarnă</span>
+    <span>Cadouri de Sărbători: Telefoane 5G în rate 0% + Internet Fibră gratuit primele 3 luni!</span>
+    <a href="oferte.html" style="text-decoration: underline; color: #FFF;">Vezi promoțiile →</a>
+  </div>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+        <select id="lang-select" aria-label="Limba" style="min-height:32px; padding:0.15rem 0.4rem; border-radius:6px; background:#0B192C; color:#fff; border:1px solid #FF7900; font-size:0.8rem;">
+          <option value="ro">🇷🇴 RO</option>
+          <option value="ru">🇷🇺 RU</option>
+          <option value="en">🇬🇧 EN</option>
+        </select>
+        <button id="senior-toggle" type="button" style="min-height:32px; padding:0.15rem 0.6rem; border-radius:6px; background:#FF7900; color:#000; font-weight:800; border:none; cursor:pointer; font-size:0.78rem;">👓 Mod Seniori</button>
+      </div>
+      <div>
+        <a href="index.html">Persoane Fizice</a> |
+        <a href="suport.html">Despre Blue</a>
+      </div>
+      <div>
+        <a href="acoperire.html">Harta Acoperire 5G</a> |
+        <a href="factura.html">Plată Factură</a> |
+        <a href="suport.html">Suport & Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-badge">B</div>
+        <div>
+          <div class="logo-text">blue</div>
+          <div class="logo-sub">telecom</div>
+        </div>
+      </a>
+      <div class="header-controls">
+        <button id="theme-toggle" class="icon-btn" aria-label="Schimbă tema" title="Mod Întunecat / Luminos">🌙</button>
+        <button id="menu-toggle" class="icon-btn" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+      </div>
+      <nav id="main-nav" aria-label="Meniu principal">
+        <a href="index.html">Acasă</a>
+        <a href="telefoane.html" class="active">Telefoane</a>
+        <a href="laptopuri.html">Laptopuri</a>
+        <a href="accesorii.html">Accesorii</a>
+        <a href="abonamente.html">Abonamente</a>
+        <a href="internet-tv.html">Internet & TV</a>
+        <a href="reincarcare.html">Reîncărcare</a>
+        <a href="oferte.html">Oferte</a>
+        <a href="cos.html">Coș</a>
+        <a href="contul-meu.html">Cont</a>
+        <a href="speedtest.html">Test Viteză 5G</a>
+        <a href="comparator.html">Comparator</a>
+        <a href="roaming.html">Roaming</a>
+        <a href="buy-back.html">Buy-Back</a>
+        <a href="advent.html">❄️ Advent</a>
+        <a href="status-comanda.html">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <p style="margin-bottom: 1rem;"><a href="telefoane.html" class="btn btn-outline-blue">← Înapoi la Telefoane</a></p>
+        <div class="product-detail">
+          <div class="product-media">
+            <div style="font-size: 6rem;">📱</div>
+            <p style="color: var(--text-muted); margin-top: 0.75rem;">OnePlus 12</p>
+          </div>
+          <div class="product-info">
+            <div class="card-tag">ONEPLUS</div>
+            <h1 class="section-title" style="font-size: 2rem;">OnePlus 12</h1>
+            <p class="section-subtitle">OnePlus 12 oferă performanță ridicată, ecran AMOLED, conectivitate 5G și încărcare rapidă.</p>
+            <div class="price" style="font-size: 1.75rem; margin-top: 1rem;">1.349 MDL / lună</div>
+            <p style="font-weight: 700;">Alege capacitatea de memorie:</p>
+            <div class="memory-options">
+              <button type="button" onclick="alegeMemorie(this)" class="mem-btn selected">256 GB</button>
+              <button type="button" onclick="alegeMemorie(this)" class="mem-btn">512 GB</button>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a href="cos.html" class="btn">Adaugă în coș</a>
+              <a href="comanda-rate.html" class="btn btn-outline-blue">Calculează rate 0%</a>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title" style="margin-bottom: 1rem;">Specificații tehnice</h2>
+        <div class="grid-cards">
+          <article class="card"><h3>Ecran</h3><p>AMOLED, până la 120 Hz</p></article>
+          <article class="card"><h3>Procesor</h3><p>Snapdragon 8 Gen 3</p></article>
+          <article class="card"><h3>Cameră</h3><p>Sistem avansat de camere</p></article>
+          <article class="card"><h3>Rețea</h3><p>5G</p></article>
+          <article class="card"><h3>Sistem</h3><p>Android / OxygenOS</p></article>
+          <article class="card"><h3>Încărcare</h3><p>Încărcare rapidă</p></article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <nav class="mobile-bottom-nav" aria-label="Meniu rapid mobil">
+    <a href="index.html"><span class="nav-ico">🏠</span><span>Acasă</span></a>
+    <a href="telefoane.html"><span class="nav-ico">📱</span><span>Magazin</span></a>
+    <a href="reincarcare.html"><span class="nav-ico">⚡</span><span>Reîncarcă</span></a>
+    <a href="factura.html"><span class="nav-ico">💳</span><span>Factură</span></a>
+    <a href="contul-meu.html"><span class="nav-ico">👤</span><span>MyBlue</span></a>
+  </nav>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Servicii Blue Telecom</h4>
+        <ul>
+          <li><a href="telefoane.html">Telefoane & Gadgeturi</a></li>
+          <li><a href="abonamente.html">Abonamente Mobile 5G</a></li>
+          <li><a href="internet-tv.html">Internet Fibră & TV</a></li>
+          <li><a href="reincarcare.html">Reîncărcare Prepay</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informații Utile</h4>
+        <ul>
+          <li><a href="oferte.html">Oferte Speciale</a></li>
+          <li><a href="acoperire.html">Acoperire Rețea 5G</a></li>
+          <li><a href="factura.html">Plată Factură Online</a></li>
+          <li><a href="suport.html">Suport & Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Cont & Magazin</h4>
+        <ul>
+          <li><a href="cont.html">Autentificare MyBlue</a></li>
+          <li><a href="cos.html">Coș de cumpărături</a></li>
+          <li><a href="cautare.html">Căutare rapidă</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Blue Telecom. Toate drepturile rezervate. Proiect realizat de Cătălin Manoli.
+    </div>
+  </footer>
+
+  <script>
+    function alegeMemorie(buton) {
+      const grup = buton.parentElement.querySelectorAll('.mem-btn');
+      grup.forEach(b => b.classList.remove('selected'));
+      buton.classList.add('selected');
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
